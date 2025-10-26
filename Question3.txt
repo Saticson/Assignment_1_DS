@@ -1,0 +1,13 @@
+code :
+//assuming header files are implemented
+int main() 
+{ 
+	int i; 
+	int arr[5] = {1}; // this will initialize the matrix with the first index storing 1 and other index storing 0 (1,0,0,0,0)
+	for (i = 0; i < 5; i++)
+		printf("%d",arr[i]); 
+		return 0; 
+} 
+
+OUTPUT: 10000
+
